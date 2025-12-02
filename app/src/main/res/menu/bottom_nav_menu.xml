@@ -1,0 +1,27 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_transaksi"
+        android:icon="@drawable/transaksi"
+        android:title="Transaksi" />
+    <item
+        android:id="@+id/nav_rekening"
+        android:icon="@drawable/rekening"
+        android:title="Rekening" />
+
+    <item
+        android:id="@+id/nav_rekap"
+        android:icon="@drawable/rekap"
+        android:title="Rekap" />
+
+    <item
+        android:id="@+id/nav_hutang"
+        android:icon="@drawable/hutang"
+        android:title="Hutang" />
+
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/settings"
+        android:title="Settings" />
+
+</menu>
